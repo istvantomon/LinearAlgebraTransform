@@ -1,0 +1,10 @@
+vertextype		PNTTB
+shader 			particle_emission.fx 	VS PS
+constantbuffertype 	complex
+gshader			particle_emission.fx	GS
+topology		pointlist
+sceneshader	0
+glowshader	0
+shadowshader	-1
+receiveshadow	0
+glassshader	-1

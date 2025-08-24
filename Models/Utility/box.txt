@@ -1,0 +1,12 @@
+mesh box.obj	PNT
+shader diffuse_fast.fx 	VS 	PS
+texture red.png
+ambientcolor 0.3 0.3 0.3 1.0
+specularIntensity 1.0
+constantbuffertype		diffuse
+topology 	trianglelist
+glowshader	-1
+shadowshader	-1
+sceneshader	0
+glassshader	-1
+receiveshadow	0

@@ -1,0 +1,30 @@
+7
+type 		scene		PreScene
+downscale	1
+---
+type		postprocess
+downscale	2
+shader		final.fx	VS	PSSimple
+inputtexture	1 0
+---
+type		postprocess
+downscale	2
+shader		postprocess.fx	VS	PSVerticalBlur
+inputtexture	1 1
+---
+type		postprocess
+downscale	2
+shader		postprocess.fx	VS	PSHorizontalBlur
+inputtexture	1 2
+---
+type		scene		Scene
+downscale	1
+---
+type		scene		Glass
+downscale	1
+---
+type		postprocess
+shader		final.fx	VS	PSGlowGlassSimple
+inputtexture	3 3 4 5
+downscale	1
+---

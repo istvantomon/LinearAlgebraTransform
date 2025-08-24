@@ -1,0 +1,11 @@
+vertextype		PNTTB
+shader 			fur_simulation.fx 	VS PS
+constantbuffertype 	complex
+gshader			fur_simulation.fx	GS
+topology		pointlist
+specularIntensity	0.1
+sceneshader	0
+glowshader	-1
+shadowshader	-1
+receiveshadow	0
+glassshader	-1

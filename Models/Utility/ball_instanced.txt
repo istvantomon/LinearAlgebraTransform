@@ -1,0 +1,13 @@
+mesh ball.obj	PNT
+shader 		Instanced/diffuse_instanced_fast.fx		VS	PS
+texture moon.png
+specularIntensity 0.2
+constantbuffertype		complex
+topology 	trianglelist
+glowshader	-1
+shadowshader	-1
+sceneshader	0
+glassshader	-1
+receiveshadow	0
+instanced	2000
+smoothnormals

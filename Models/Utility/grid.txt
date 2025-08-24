@@ -1,0 +1,10 @@
+vertextype	PT
+shader 		simpleshader.fx 	VS 	PS
+texture 	red.png
+constantbuffertype		complex
+topology 	linelist
+glowshader	-1
+shadowshader	-1
+sceneshader	0
+glassshader	-1
+receiveshadow	0

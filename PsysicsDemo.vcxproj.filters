@@ -1,0 +1,340 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="attachedgeometry.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="cameraclass.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="d3dclass.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="graphclass.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="inputclass.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="loadmesh.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Mesh.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="meshgeometry.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="modelclass.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="mouseclass.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="polygonclass.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="primitivegeometries.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="quadclass.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="rawmeshclass.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="renderengine.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="rendertextureclass.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="shaderclass.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="systemclass.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="texturearray.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="buttonclass.cpp">
+      <Filter>UI elements</Filter>
+    </ClCompile>
+    <ClCompile Include="checkboxclass.cpp">
+      <Filter>UI elements</Filter>
+    </ClCompile>
+    <ClCompile Include="UIiconclass.cpp">
+      <Filter>UI elements</Filter>
+    </ClCompile>
+    <ClCompile Include="UIclass.cpp">
+      <Filter>UI elements</Filter>
+    </ClCompile>
+    <ClCompile Include="sliderclass.cpp">
+      <Filter>UI elements</Filter>
+    </ClCompile>
+    <ClCompile Include="particleeffect.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="DDSTextureLoader.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="menuclass.cpp">
+      <Filter>UI elements</Filter>
+    </ClCompile>
+    <ClCompile Include="scrolldownclass.cpp">
+      <Filter>UI elements</Filter>
+    </ClCompile>
+    <ClCompile Include="core.cpp">
+      <Filter>core functions</Filter>
+    </ClCompile>
+    <ClCompile Include="core_UI_handler.cpp">
+      <Filter>core functions</Filter>
+    </ClCompile>
+    <ClCompile Include="textclass.cpp">
+      <Filter>UI elements</Filter>
+    </ClCompile>
+    <ClCompile Include="collision.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="attachedgeometry.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="cameraclass.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="d3dclass.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="globalvariables.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="graphclass.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="inputclass.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="loadmesh.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="meshgeometry.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="modelclass.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="mouseclass.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="polygonclass.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="primitivegeometries.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="quadclass.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="renderengine.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="rawmeshclass.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="rendertextureclass.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <CLInclude Include="resource.h">
+      <Filter>headers</Filter>
+    </CLInclude>
+    <ClInclude Include="shaderclass.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="systemclass.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="texturearray.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="core.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Mesh.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="buttonclass.h">
+      <Filter>UI elements</Filter>
+    </ClInclude>
+    <ClInclude Include="checkboxclass.h">
+      <Filter>UI elements</Filter>
+    </ClInclude>
+    <ClInclude Include="sliderclass.h">
+      <Filter>UI elements</Filter>
+    </ClInclude>
+    <ClInclude Include="UIclass.h">
+      <Filter>UI elements</Filter>
+    </ClInclude>
+    <ClInclude Include="UIiconclass.h">
+      <Filter>UI elements</Filter>
+    </ClInclude>
+    <ClInclude Include="particleeffect.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+    <ClInclude Include="menuclass.h">
+      <Filter>UI elements</Filter>
+    </ClInclude>
+    <ClInclude Include="scrolldownclass.h">
+      <Filter>UI elements</Filter>
+    </ClInclude>
+    <ClInclude Include="core_UI_handler.h">
+      <Filter>core functions</Filter>
+    </ClInclude>
+    <ClInclude Include="textclass.h">
+      <Filter>UI elements</Filter>
+    </ClInclude>
+    <ClInclude Include="collision.h">
+      <Filter>headers</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Tutorial06.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Shaders\bumpmapping.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Instanced\bumpmapping_instanced.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\bumpmapping_reflection.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\bumpmapping_shadow.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\diffuse.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Instanced\diffuse_instanced.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Postprocess\final.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Fire.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\fire_instanced.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Tessellation\curvature_domainshader.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Tessellation\domainshaderLOD.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\fur_simulation.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\glass.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\mapshader.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\simpleshader.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Tessellation\simple_tessellation.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Tessellation\simple_hullshader.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Tessellation\simple_domainshader.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="UI\slideshowshader.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="UI\smokeshader.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Tessellation\tessellationVPS.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="UI\textshader.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\water.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\water_droplets.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Tessellation\hullshaderPNTTB.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="UI\iconshader.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Instanced\iridescence_instanced.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\normalmap.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\particle_emission.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Instanced\particle_emission_instanced.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\projection2D.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\heightmap.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\Instanced\heightmap_instanced.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Shaders\iridescence.fx">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Postprocess\postprocess.fx">
+      <Filter>Shaders</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Shaders">
+      <UniqueIdentifier>{00db35e4-435b-4111-9cce-daf4ade51866}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="headers">
+      <UniqueIdentifier>{28d310b2-35d6-4ee0-bcb2-07a94eeb246a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources">
+      <UniqueIdentifier>{210df351-5ab6-4615-852d-154879ef5f1b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI elements">
+      <UniqueIdentifier>{86908ae0-0d70-410f-860a-81546ebda902}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="core functions">
+      <UniqueIdentifier>{cea7aefb-c60c-4ebc-a19e-534ffc759d79}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Shaders\Instanced\diffuse_instanced_fast.fx">
+      <Filter>Shaders</Filter>
+    </FxCompile>
+    <FxCompile Include="Shaders\diffuse_fast.fx">
+      <Filter>Shaders</Filter>
+    </FxCompile>
+  </ItemGroup>
+</Project>

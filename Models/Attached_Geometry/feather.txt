@@ -1,0 +1,10 @@
+vertextype		PNTTB
+shader 			diffuse.fx 	VS PS
+shader			diffuse.fx	VS PSBlack
+texture			feather.png
+constantbuffertype 	complex
+glowshader	1
+shadowshader	-1
+sceneshader	0
+glassshader	-1
+receiveshadow	0

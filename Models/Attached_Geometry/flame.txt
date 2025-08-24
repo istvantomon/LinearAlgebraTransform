@@ -1,0 +1,11 @@
+vertextype		PT
+shader 			Fire.fx 	VS PS
+texture			fire_shape.png
+texture			fire_color.png
+texture			fire_noise.png
+constantbuffertype 	fire
+glowshader	0
+shadowshader	-1
+sceneshader	0
+glassshader	-1
+receiveshadow	0

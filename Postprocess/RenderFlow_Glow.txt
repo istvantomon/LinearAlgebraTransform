@@ -1,0 +1,22 @@
+5
+type 		scene		PreScene
+downscale	2
+---
+type		postprocess
+downscale	2
+shader		postprocess.fx	VS	PSVerticalBlur
+inputtexture	1 0
+---
+type		postprocess
+downscale	2
+shader		postprocess.fx	VS	PSHorizontalBlur
+inputtexture	1 1
+---
+type		scene		Scene
+downscale	1
+---
+type		postprocess
+shader		final.fx	VS	PSAdd
+inputtexture	2 3 2
+downscale	1
+---

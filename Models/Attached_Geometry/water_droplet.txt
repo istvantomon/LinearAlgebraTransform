@@ -1,0 +1,10 @@
+vertextype		PNTTB
+shader 			water_droplets.fx 	VS PS
+constantbuffertype 	complex
+gshader			water_droplets.fx	GS
+topology		pointlist
+sceneshader	-1
+glowshader	-1
+shadowshader	-1
+receiveshadow	0
+glassshader	0

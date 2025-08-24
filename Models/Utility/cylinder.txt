@@ -1,0 +1,10 @@
+shader diffuse.fx 	VS 	PS
+texture red.png
+specularIntensity 1.0
+constantbuffertype		complex
+topology 	trianglelist
+glowshader	-1
+shadowshader	-1
+sceneshader	0
+glassshader	-1
+receiveshadow	0

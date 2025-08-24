@@ -1,0 +1,10 @@
+vertextype	PT
+shader 		projection2D.fx 	VS 	PS
+texture 	black.png
+constantbuffertype	complex
+topology 	linelist
+glowshader	0
+shadowshader	-1
+sceneshader	0
+glassshader	-1
+receiveshadow	0

@@ -1,0 +1,13 @@
+vertextype		PNTTB
+shader			heightmap.fx	VS PS
+shader			bumpmapping.fx	VS PSOnlySpecular
+shader			normalmap.fx	VS PS
+texture			ice.png
+texture			ice_normal.png
+specularIntensity	1.0
+constantbuffertype 	complex
+glowshader		1
+shadowshader		0
+receiveshadow		0
+sceneshader		-1
+glassshader		2	

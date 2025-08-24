@@ -1,0 +1,10 @@
+mesh		box_wireframe.obj	PT
+shader 		simpleshader.fx 	VS 	PS
+texture 	red.png
+constantbuffertype		complex
+topology 	linelist
+glowshader	0
+shadowshader	-1
+sceneshader	0
+glassshader	-1
+receiveshadow	0

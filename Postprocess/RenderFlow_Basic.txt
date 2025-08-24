@@ -1,0 +1,4 @@
+1
+type		scene		Scene
+downscale	1
+---
